@@ -1,0 +1,22 @@
+.label-section input,
+.label-section select,
+.label-section button {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  margin: 0.3rem;
+}
+
+.label-section button {
+  background: #c7a0ff;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.label-section button:hover {
+  background: #a873ff;
+}

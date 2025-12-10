@@ -1,0 +1,41 @@
+/* --- Import all components --- */
+@import url("./components/banner.css");
+@import url("./components/bubbles.css");
+@import url("./components/button.css");
+@import url("./components/card.css");
+@import url("./components/final-candle.css");
+@import url("./components/typeform-widget.css");
+@import url("./components/label-section.css");
+@import url("./components/footer.css");
+
+/* --- Base / additional overrides if needed --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #2a0747;
+  background: linear-gradient(180deg, #fff7fa 0%, #f2e6ff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}

@@ -1,0 +1,76 @@
+/* --- Header (Optional Site Title) --- */
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #5a3d91;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  color: #7a5cbf;
+  font-weight: 500;
+}
+
+/* --- Banner / Hero --- */
+.banner {
+  width: 100%;
+  background: linear-gradient(135deg, #5a3d91, #c7a0ff);
+  color: #fff;
+  padding: 3rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+}
+
+.banner .container {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner h2 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.btn-blue {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: linear-gradient(90deg,#5a3d91,#7b2cbf);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 12px;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(123,44,191,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.btn-blue:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 12px 32px rgba(123,44,191,0.45);
+  background: linear-gradient(90deg,#7b2cbf,#5a3d91);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .btn-blue { padding: 0.7rem 1.6rem; font-size: 0.95rem; }
+}
+@media (max-width: 480px) {
+  .btn-blue { padding: 0.6rem 1.2rem; font-size: 0.9rem; }
+}
